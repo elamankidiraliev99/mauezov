@@ -1,0 +1,2 @@
+# mauezov
+Lessons about AI
